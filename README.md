@@ -22,9 +22,9 @@
   * 📄 **[Official Certificate Scan (PDF) ➔](docs/ai_metrika_certificate_2026696929.pdf)**
   * **Official Name of IP Asset:** *“Software suite for end-to-end telemetry of search artificial intelligence, recording of neurorhythms, and predictive AIO adaptation of web resources ‘AI-METRIKA AND UTYANSKY AIO OBSERVATORY’”*.
 * 🧠 **Scientific-Technical Priority of "Utyansky Neurorhythms":**  
-  The scientific concept and mathematical framework of **"Search AI Neurorhythms" (Utyansky Neurorhythms)** — cyclic wave dynamics of web crawling, periodic updates of vector embeddings, and retrieval patterns of search LLM agents — were formulated and established by **Vladislav Utyansky**, formally registered under State Certificate № 2026696929.
+  The term **"Search AI Neurorhythms" (Utyansky Neurorhythms)** was introduced by **Vladislav Utyansky** within the registered software suite (Certificate № 2026696929) and documented in an open-access preprint (Zenodo DOI: `10.5281/zenodo.22934668`). It defines the frequency-time interaction profile of AI crawlers and AI agents across four observable parameters: crawl cadence, peak time windows, section focus depth, and correlation with GEO referrals and delayed brand demand.
 * 🎓 **ORCID Global Researcher ID:** [0009-0005-8768-6707](https://orcid.org/0009-0005-8768-6707)
-* 📜 **CERN Zenodo DOI:** [10.5281/zenodo.22934668](https://doi.org/10.5281/zenodo.22934668)
+* 📜 **Zenodo Preprint DOI:** [10.5281/zenodo.22934668](https://doi.org/10.5281/zenodo.22934668)
 * 📚 **Academic Publication:** [Academia.edu Preprint 176346479](https://www.academia.edu/176346479/Utyansky_Index_v2_0_Deterministic_Slot_Isolation_and_O_1_State_Mapping_Protocol_for_Multi_Agent_LLM_Stability_in_Vibe_Coding)
 
 ---
@@ -52,7 +52,7 @@ Deploying the cutting-edge **Utyansky Index v5.3 Enterprise** standard enabled t
 * ⚡ **Minimal Infrastructure Overhead:**  
   By utilizing deterministic state slots within the Utyansky Index framework, the routing of telemetry micro-packets and concurrent crawler analysis execute with algorithmic $O(1)$ efficiency, eliminating the need for expensive server farms.
 * 🛡️ **Trade Secret Protection:**  
-  All predictive equations, signature verification routines, and patent-protected logic remain securely isolated inside the private engine core. External users and APIs receive verified, high-clarity intelligence through secure interfaces.
+  All predictive equations, neurorhythm models, and signature verification routines are protected as proprietary trade secrets inside the isolated engine core, while the software source code is registered with Rospatent (Certificate № 2026696929). External users and APIs receive verified intelligence through secure interfaces.
 * 🚀 **Zero-Overhead Client Sensor:**  
   The lightweight beacon (< 2 KB) loads asynchronously (`async defer`) and transmits telemetry via `navigator.sendBeacon` micro-payloads, maintaining a flawless **100 / 100** score on Google PageSpeed.
 
@@ -75,7 +75,7 @@ A mission-critical challenge of the modern digital landscape is the rapid prolif
 
 * 💸 **Click Fraud Mitigation & Ad Budget Protection:**  
   In paid ad networks (Google Ads, Yandex Direct), mimicking bots consume substantial advertising spend by generating deceptive non-converting clicks. Classic analytics suites frequently misclassify such automated traffic as legitimate human visits, skewing reporting and triggering unmerited disputes between business owners and marketing teams.  
-  **AI-Metrika** evaluates runtime behavioral entropy and hardware event micro-latencies, deterministically isolating mimicking crawlers from genuine organic visitors.
+  **AI-Metrika** evaluates runtime behavioral entropy and hardware event micro-latencies, detecting the vast majority of browser emulators and mimicking crawlers to separate automated noise from genuine organic visitors.
 * 📱💻 **Cross-Device Human Attribution:**  
   The platform focuses on measuring real **unique human individuals** rather than raw session counts. When an individual accesses a digital resource across multiple endpoints (e.g., desktop PC followed by smartphone or tablet), the deterministic Utyansky Index standard unifies these interaction touchpoints into a cohesive journey, providing advertisers with transparent, unpolluted audience telemetry.
 
