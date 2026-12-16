@@ -14,6 +14,13 @@
 
 ---
 
+## 📰 News & Updates — December 16, 2026
+* **New Cabinet Feature (`app.vcodes.ru`):** added built-in "Site & GEO Audit [PRO]" tab (up to 20 site and brand visibility checks per day with separate PDF reports).
+* **Full English Localization (RU / EN):** translated `vcodes.ru`, the `app.vcodes.ru` dashboard, and all 13 visual guide screens at `/guide.html` and `/en/guide.html`.
+* **Security & Telemetry Hardening:** unified scan logging and quota control, XSS protection, and tightened access restrictions on service paths.
+
+---
+
 ## 👨‍🔬 Author & State Scientific-Technical Priority
 
 * **Author & Systems Architect:** **Vladislav Utyansky** — Computer Scientist, AI Systems Architect, Creator of the deterministic [Utyansky Index Architecture](https://github.com/vlad-utyansky/utyansky-index).
